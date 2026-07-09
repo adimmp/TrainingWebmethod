@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="modifiable">false</value>
+  <value name="originURI">file:///C:\Users\00332890\Downloads\styleSheet.xslt</value>
+  <value name="node_nsName">DemoAdim.xslt:xsltTranslator</value>
+  <value name="node_pkg">DemoAdim</value>
+  <value name="node_type">xsltservice</value>
+</Values>
